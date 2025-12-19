@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html,
+body{
+    width: 100%;
+    height: 100%;
+    background-color: black;
+}
+
+main{
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right bottom, rgb(41, 41, 41),rgb(32, 32, 32),rgb(0, 0, 0));
+    padding: 20px;
+    
+}
+
+section{
+    height: 100%;
+    width: 350px;
+    color: white;
+    margin: auto;
+    border-radius: 10px;
+    /* overflow: hidden; */
+}
+
+.all-reels{
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    scroll-snap-type: y mandatory;
+    scroll-behavior: smooth;
+}
+
+.all-reels::-webkit-scrollbar{
+    display: none;
+}
+
+.reels{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+}
+
+.reels video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+
+.reels .bottom{
+    width: 100%;
+    padding: 30px 20px;
+    background: linear-gradient(rgba(0, 0, 0, 0),rgba(0, 0, 0, 0.365));
+    position: absolute;
+    bottom: 0;
+}
+
+.bottom .user{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.bottom .user img{
+   height: 30px;
+   width: 30px;
+   border-radius: 50%;
+   object-fit: cover;
+}
+
+.bottom>h3{
+    font-weight: 500;
+    font-size: 20px;
+    font-size: 1.1rem;
+}
+
+.bottom h3 span{
+    font-weight: 700;
+    letter-spacing: 0.2px;
+}
+
+.bottom .user button{
+    padding: 3px 10px;
+    background-color: transparent;
+    border: none;
+    border-radius: 1px;
+    color: white;
+    border: 1px solid white;
+}
+
+button:active{
+    scale: 0.95;
+}
+
+
+button:hover{
+    cursor: pointer;
+}
+
+.right{
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+    position: absolute;
+    right: 0;
+    bottom: 12%;
+    /* transform: translateX(100%); */
+    
+}
+
+.right h4{
+    cursor: pointer;
+}
+.right i{
+    font-size: 26px;
+    font-weight: 100;
+}
+
+.right h6{
+    font-size: 13px;
+}
+
+.right>div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.love{
+    color: red;
+}
