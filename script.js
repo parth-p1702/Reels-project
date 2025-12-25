@@ -154,6 +154,7 @@ addData();
 
 allReels.addEventListener('click',(val)=>{
   // like count and dislike
+  
   if(val.target.className == 'like'){
     if(!reels[val.target.id].isLiked){
     reels[val.target.id].likeCount++;
